@@ -1,0 +1,27 @@
+# telegram 机器人 token
+tg_bot_token: "7874806122:AAGzEToxE4UhBQwnSTARSfj_iCJmCF4moGY"
+# 管理后台 api 地址
+api: ""
+# 管理后台地址
+admin_host: "http://192.168.10.133:8080/"
+# 充值地址；设置 USDT 的地址
+payment_address: ""
+# 客服
+tg_service: ""
+# 时区设置
+tz: "Asia/Shanghai"
+
+
+mysql:
+  host: "192.168.10.179"
+  port: 3306
+  db: "gva"
+  username: "root"
+  password: "123456"
+  debug: true
+
+redis:
+  host: "192.168.10.179"
+  port: 6379
+  db: 10
+  password: ""

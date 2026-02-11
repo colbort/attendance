@@ -1,0 +1,26 @@
+# telegram 机器人 token  7103194025:AAEqtX56cfnu2F20CudX0FcKWS9yT_DjRL8
+tg_bot_token: "8481236130:AAEXzkqupgfWRrHYCgBwztyx1DTD-aCGE6w"
+# 管理后台 api 地址
+api: ""
+# 管理后台地址
+admin_host: "http://192.168.10.133:8080/"
+# 充值地址；设置 USDT 的地址
+payment_address: "TUb2ML86GHg6G3mzuprrP8C4nqgRMPnwnk"
+# 客服
+tg_service: "@kuailedabenyin001"
+# 时区设置
+tz: "Asia/Shanghai"
+
+mysql:
+  host: "52.76.70.217"
+  port: 3306
+  db: "attendance"
+  username: "attendance"
+  password: "4cc85PrKRw43XYXd"
+  debug: true
+
+redis:
+  host: "127.0.0.1"
+  port: 6379
+  db: 10
+  password: "YbdsiYNJwejjskq573"
